@@ -1,0 +1,25 @@
+198:      <div className="md:hidden bg-white border-b border-stone-200 p-4 flex items-center justify-between sticky top-0 z-50 print:hidden">
+211:      <aside className={`${isMobileMenuOpen ? 'translate-x-0' : '-translate-x-full'} md:translate-x-0 fixed md:static inset-0 z-40 w-64 bg-white border-r border-stone-200 flex flex-col transition-transform duration-300 ease-in-out print:hidden`}>
+344:      <main className="flex-1 overflow-auto print:overflow-visible">
+345:        <header className="h-16 bg-white border-b border-stone-200 px-8 flex items-center justify-between sticky top-0 z-10 print:hidden">
+509:  const printDashboard = async () => {
+516:    // Show print header
+517:    const printHeader = element.querySelector('.print\\:block');
+518:    if (printHeader) {
+519:      originalStyles.set(printHeader, printHeader.className);
+520:      printHeader.className = printHeader.className.replace('hidden', 'block');
+524:    const hiddenElements = element.querySelectorAll('.print\\:hidden');
+584:      if (printHeader) {
+585:        printHeader.className = originalStyles.get(printHeader);
+627:        <div className="print:hidden" data-html2canvas-ignore>
+629:            onClick={printDashboard} 
+637:      <div className="hidden print:block text-center mb-8 border-b-2 border-stone-900 pb-4">
+644:      <div className="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm flex flex-wrap gap-4 items-end print:hidden" data-html2canvas-ignore>
+770:        <div className="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm print:break-inside-avoid">
+772:          <div className="h-64 print:h-[300px]">
+790:        <div className="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm print:break-inside-avoid">
+792:          <div className="h-64 print:h-[300px]">
+812:        <div className="bg-white p-4 rounded-2xl border border-stone-200 shadow-sm overflow-hidden flex flex-col print:break-inside-avoid print:overflow-visible">
+814:          <div className="overflow-x-auto flex-1 print:overflow-visible">
+851:        <div className="bg-white p-6 rounded-2xl border border-stone-200 shadow-sm overflow-hidden flex flex-col print:break-inside-avoid print:overflow-visible">
+853:          <div className="overflow-y-auto flex-1 print:overflow-visible">
